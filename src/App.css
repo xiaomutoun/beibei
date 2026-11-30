@@ -133,6 +133,180 @@
   line-height: 1.7;
 }
 
+.wubi-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto;
+}
+
+.wubi-quiz {
+  margin-top: 28px;
+}
+
+.wubi-quiz h2 {
+  margin: 0 0 8px;
+  font-size: 1.3rem;
+}
+
+.wubi-quiz-characters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(120px, 100%), 1fr));
+  gap: 10px;
+  max-width: 640px;
+  margin: 16px auto 0;
+}
+
+.wubi-quiz-character {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 10px;
+  background: rgba(2, 6, 23, 0.4);
+  color: #f1f5f9;
+}
+
+.wubi-quiz-character span {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.wubi-quiz-character input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 9px 10px;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  border-radius: 8px;
+  background: #0f172a;
+  color: #f8fafc;
+  font: inherit;
+  text-transform: uppercase;
+}
+
+.wubi-quiz-character input:focus-visible,
+.wubi-quiz-submit:focus-visible {
+  outline: 2px solid #7dd3fc;
+  outline-offset: 3px;
+}
+
+.wubi-quiz-submit {
+  margin-top: 16px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: #38bdf8;
+  color: #082f49;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.App-header .wubi-quiz-feedback {
+  min-height: 1.5em;
+  margin: 12px 0 0;
+  color: #86efac;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+.App-header .wubi-quiz-feedback.error {
+  color: #fca5a5;
+}
+
+.memory-challenge-page {
+  box-sizing: border-box;
+  width: min(100%, 520px);
+  padding: 28px 20px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.72);
+}
+
+.memory-challenge-header {
+  margin-bottom: 20px;
+}
+
+.memory-challenge-header .memory-challenge-eyebrow {
+  margin: 0 0 8px;
+  color: #7dd3fc;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.memory-challenge-header h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+}
+
+.memory-challenge-header > p:last-child {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+.memory-challenge-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  color: #cbd5e1;
+}
+
+.memory-challenge-status strong {
+  color: #86efac;
+}
+
+.memory-challenge-status button {
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: #082f49;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.memory-challenge-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.memory-challenge-card {
+  aspect-ratio: 1;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  border-radius: 12px;
+  background: rgba(30, 41, 59, 0.9);
+  color: #7dd3fc;
+  font: inherit;
+  font-size: clamp(1.5rem, 8vw, 2.5rem);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.memory-challenge-card.revealed {
+  background: rgba(56, 189, 248, 0.15);
+  color: #fff;
+}
+
+.memory-challenge-card.matched {
+  border-color: #86efac;
+}
+
+.memory-challenge-card:focus-visible,
+.memory-challenge-status button:focus-visible {
+  outline: 2px solid #7dd3fc;
+  outline-offset: 3px;
+}
+
 .election-page {
   box-sizing: border-box;
   width: min(100%, 1000px);
