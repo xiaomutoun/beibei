@@ -9,7 +9,7 @@ import MemoryChallenge from './pages/MemoryChallenge';
 import WubiIntro from './pages/WubiIntro';
 
 function App() {
-  const [activePage, setActivePage] = useState<'guessHero' | 'memoryChallenge' | 'learnCoding' | 'others' | 'election' | 'wubiIntro'>('election');
+  const [activePage, setActivePage] = useState<'guessHero' | 'memoryChallenge' | 'learnCoding' | 'others' | 'election' | 'wubiIntro'>('wubiIntro');
 
   return (
     <div className="App">
