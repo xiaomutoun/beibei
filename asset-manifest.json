@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/beibei/static/css/main.4c758cde.css",
-    "main.js": "/beibei/static/js/main.76bfd0c2.js",
+    "main.js": "/beibei/static/js/main.8a0a0cd7.js",
     "static/js/453.883984d6.chunk.js": "/beibei/static/js/453.883984d6.chunk.js",
     "static/media/05.PNG": "/beibei/static/media/05.fac76866f16d40aa5748.PNG",
     "static/media/04.PNG": "/beibei/static/media/04.b4505b495a00bad76fc6.PNG",
@@ -15,11 +15,11 @@
     "static/media/wubi_2.PNG": "/beibei/static/media/wubi_2.b0b683648a44fd8a2a54.PNG",
     "index.html": "/beibei/index.html",
     "main.4c758cde.css.map": "/beibei/static/css/main.4c758cde.css.map",
-    "main.76bfd0c2.js.map": "/beibei/static/js/main.76bfd0c2.js.map",
+    "main.8a0a0cd7.js.map": "/beibei/static/js/main.8a0a0cd7.js.map",
     "453.883984d6.chunk.js.map": "/beibei/static/js/453.883984d6.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.4c758cde.css",
-    "static/js/main.76bfd0c2.js"
+    "static/js/main.8a0a0cd7.js"
   ]
 }
